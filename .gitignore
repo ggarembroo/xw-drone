@@ -1,0 +1,6 @@
+﻿# Local clones / build artifacts
+sources/**/.git/
+sources/**/build/
+sources/**/flash_download_tool*/
+__pycache__/
+*.pyc
